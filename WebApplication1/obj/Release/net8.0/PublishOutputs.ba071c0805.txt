@@ -1,0 +1,7 @@
+C:\Users\pari9\Desktop\Capgemini\Day 60\WebApplication1\WebApplication1\obj\Release\net8.0\PubTmp\Out\WebApplication1.exe
+C:\Users\pari9\Desktop\Capgemini\Day 60\WebApplication1\WebApplication1\obj\Release\net8.0\PubTmp\Out\appsettings.Development.json
+C:\Users\pari9\Desktop\Capgemini\Day 60\WebApplication1\WebApplication1\obj\Release\net8.0\PubTmp\Out\appsettings.json
+C:\Users\pari9\Desktop\Capgemini\Day 60\WebApplication1\WebApplication1\obj\Release\net8.0\PubTmp\Out\WebApplication1.dll
+C:\Users\pari9\Desktop\Capgemini\Day 60\WebApplication1\WebApplication1\obj\Release\net8.0\PubTmp\Out\WebApplication1.deps.json
+C:\Users\pari9\Desktop\Capgemini\Day 60\WebApplication1\WebApplication1\obj\Release\net8.0\PubTmp\Out\WebApplication1.runtimeconfig.json
+C:\Users\pari9\Desktop\Capgemini\Day 60\WebApplication1\WebApplication1\obj\Release\net8.0\PubTmp\Out\WebApplication1.pdb
